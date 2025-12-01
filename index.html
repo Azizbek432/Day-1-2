@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+<header>
+        <h1>HTML Practice: Forms, Inputs, Tables, Video, YouTube</h1>        
+        <h2>1. Login Form</h2>
+        <form>
+            <label for="username">Username:</label><br>
+            <input id="username" type="text" placeholder="Usernmae ni yozing"><br><br>
+
+            <label for="password">Password:</label><br>
+            <input id="password" type="password" placeholder="Parolni kiriting"><br><br>
+
+            <input type="submit" value="Login">
+            <input type="reset" value="Clear">
+        </form>
+
+        <hr>        
+        <h2>2. Registration Form</h2>
+
+        <form>
+            <label>Full Name:</label><br>
+            <input type="text"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email"><br><br>
+
+            <label>Age:</label><br>
+            <input type="number"><br><br>
+
+            <p><strong>Gender:</strong></p>
+            <label for="gender-male">
+                <input id="gender-male" type="radio" name="gender" value="male">
+                Male
+            </label>
+            <label for="gender-female">
+                <input id="gender-female" type="radio" name="gender" value="female">
+                Female
+            </label>
+
+            <p><strong>Interests (checkbox):</strong></p>
+            <label>
+                <input type="checkbox" nam="html" value="html">
+                HTML
+            </label>
+            <label>
+                <input type="checkbox" name="css" value="css">
+                CSS
+            </label>
+            <label>
+                <input type="checkbox" name="js" value="js">
+                JavaScript
+            </label><br><br>
+
+            <label for="country">Country:</label>
+            <select id="country" name="country">
+                <option value="" selected=""> -- Select country -- </option>
+                <option value="">Uzbekistan</option>
+                <option value="">Germany</option>
+                <option value="">United States</option>
+            </select><br><br>
+
+            <label>Birth date:</label><br>
+            <input type="date"><br><br>
+
+            <label>Meeting time:</label><br>
+            <input type="time"><br><br>
+
+            <input type="submit" value="Register">
+        </form>
+        <hr>
+</header>   
+<main>
+    <h2>3. Table Practice</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>First name</th>
+                    <th>Last name</th>
+                    <th>Gender</th>
+                    <th>Year of birth</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Albert</td>
+                    <td>Einstein</td>
+                    <td>Male</td>
+                    <td>1879</td>
+                </tr>
+                <tr>
+                    <td>Stephen</td>
+                    <td>Hawking</td>
+                    <td>Male</td>
+                    <td>1942</td>
+                </tr>
+            </tbody>
+        </table>
+        <hr>
+        <h2>4. Image + Text Table Layout</h2>
+        <table border="1">
+            <tbody><tr>
+                <td>
+                    <img src="https://it-park.uz/storage/images/news/normal/KcKgtBnehFZeFjh3Om0nuSx9jtOTe7XfmTb3qlvC.png" width="600" height="450">
+                </td>
+                <td align="center">
+                    <h3>Muminov St 4</h3>
+                    <p>Uzbekistan, Tashkent</p>
+                    <a href="">Google Maps</a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+<hr>
+        
+        <h2>5. Local Video Practice</h2>
+
+        <video src="Video_of_nature.mp4" autoplay muted controls loop width="600">
+        </video>
+
+        <hr>       
+
+        <iframe width="600" height="340" src="https://www.youtube.com/embed/FSmLsJftqkE" title="Prezident Shavkat Mirziyoyev &quot;IT-Park&quot; loyihasining ikkinchi bosqichini boshlab berdi I Axborot 24" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <hr>
+        <h2>7. Short Quiz</h2>
+        <p>Savollarga HTMLda javob yozing (ul/li ichida):</p>
+
+        <ol>
+            <li>Checkbox va radio farqi nima?</li>
+            <li>thead va tbody nima uchun kerak?</li>
+            <li>Video autoplay ishlashi uchun qanday atribut kerak?</li>
+            <li>Placeholder va value farqi?</li>
+        </ol>
+    </main>     
+</body>
+</html>
